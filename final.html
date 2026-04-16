@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Финал: Командный центр</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo"><b>🏁 Финал</b></div>
+        <div class="links">
+            <a href="index.html">Главная</a>
+            <a href="final.html">Финал</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            
+            <div id="final-input-area">
+                <h1>Введите мастер-код</h1>
+                <p>Соберите все 4 буквы, полученные от Программиста, Безопасника, Веб-мастера и Аналитика.</p>
+                <input id="final-code" placeholder="4 БУКВЫ" maxlength="4" style="text-align: center; font-size: 2rem; letter-spacing: 10px;">
+                <button onclick="verifyFinalCode()" style="width: 100%; font-size: 1.2rem;">АКТИВИРОВАТЬ CORENET</button>
+            </div>
+
+            <div id="victory-message" style="display:none; text-align: center;">
+                <h1 style="color: #10b981;">🌍 СИСТЕМА СПАСЕНА!</h1>
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=600" style="width: 100%; border-radius: 15px; margin: 20px 0;">
+                <p>Невероятно! Введя код <b>LOVE</b> (Единство/Любовь), вы запустили протокол восстановления человечности в ядре CoreNet.</p>
+                <p>Вирус самоликвидировался. Свет вернулся в города, транспортные магистрали ожили, а связь была восстановлена за считанные секунды.</p>
+                <h3>✨ Миссия завершена успешно. Вы — легенды цифрового мира.</h3>
+                <a href="index.html"><button>Сыграть еще раз</button></a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

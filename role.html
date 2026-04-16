@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Выбор специалиста</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo"><b>🎭 Доступ</b></div>
+        <div class="links">
+            <a href="index.html">Главная</a>
+            <a href="final.html">Финал</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h2>Выберите специализацию</h2>
+            <p>Каждый эксперт может добыть только один символ глобального пароля.</p>
+            
+            <div class="role-grid">
+                <div class="role-card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/606/606225.png" alt="dev">
+                    <h3>Программист</h3>
+                    <p>Анализ поврежденных алгоритмов и исправление циклов.</p>
+                    <button onclick="setRole('programmer')">Выбрать</button>
+                </div>
+                <div class="role-card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2092/2092663.png" alt="sec">
+                    <h3>Безопасность</h3>
+                    <p>Взлом зашифрованных пакетов данных вируса.</p>
+                    <button onclick="setRole('security')">Выбрать</button>
+                </div>
+                <div class="role-card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1055/1055666.png" alt="web">
+                    <h3>Веб-мастер</h3>
+                    <p>Восстановление структуры сетевых интерфейсов.</p>
+                    <button onclick="setRole('web')">Выбрать</button>
+                </div>
+                <div class="role-card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1904/1904235.png" alt="analyst">
+                    <h3>Аналитик</h3>
+                    <p>Поиск закономерностей в хаотичном потоке чисел.</p>
+                    <button onclick="setRole('analyst')">Выбрать</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

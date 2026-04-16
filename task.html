@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Рабочая станция</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo"><b>🧩 Терминал</b></div>
+        <div class="links">
+            <a href="index.html">Главная</a>
+            <a href="final.html">Финал</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card" id="task-container">
+            <h2 id="role-title">Загрузка задания...</h2>
+
+            <div id="programmer" style="display:none">
+                <p>Вирус повредил цикл. Какое значение будет у переменной <b>x</b> после выполнения?</p>
+                <pre style="background:#0f172a; padding:10px;">x = 10&#10;for i in range(3):&#10;  x = x - 2</pre>
+                <input id="a1" placeholder="Введите число">
+                <button onclick="checkAnswer('4', 'a1', 'L')">Отправить патч</button>
+            </div>
+
+            <div id="security" style="display:none">
+                <p>Шифр Цезаря (сдвиг +1). Какое слово зашифровано в <b>"BNQ"</b>?</p>
+                <input id="a2" placeholder="Ваш ответ">
+                <button onclick="checkAnswer('amp', 'a2', 'O')">Взломать</button>
+            </div>
+
+            <div id="web" style="display:none">
+                <p>Какой CSS-параметр делает элемент невидимым, но оставляет его в структуре страницы?</p>
+                <input id="a3" placeholder="Название свойства">
+                <button onclick="checkAnswer('visibility', 'a3', 'V')">Применить фикс</button>
+            </div>
+
+            <div id="analyst" style="display:none">
+                <p>Продолжите логический ряд бинарного кода: <b>1, 2, 4, 8, ...</b></p>
+                <input id="a4" placeholder="Число">
+                <button onclick="checkAnswer('16', 'a4', 'E')">Вычислить</button>
+            </div>
+
+            <p id="msg"></p>
+
+            <div id="cipher-box" class="cipher-part">
+                Ваша часть шифра: <strong id="letter-display">?</strong>
+                <p style="font-size: 1rem; color: #94a3b8;">Запомните её и вернитесь к выбору ролей или идите в Финал.</p>
+                <a href="role.html"><button style="background: #10b981;">Выбрать другую роль</button></a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        const role = getRole();
+        if(role) {
+            document.getElementById(role).style.display = "block";
+            document.getElementById("role-title").innerText = "Задание для: " + role;
+        }
+    </script>
+</body>
+</html>
